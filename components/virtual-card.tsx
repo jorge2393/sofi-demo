@@ -361,7 +361,7 @@ export function VirtualCard() {
                       "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors",
                       isFundLoading || !fundAmount || isFundSuccess
                         ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                        : "bg-[#2b415a] text-white hover:bg-[#3a5a7a]"
+                        : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
                     )}
                     onClick={handleFundCard}
                     disabled={isFundLoading || !fundAmount || isFundSuccess}
@@ -400,10 +400,10 @@ export function VirtualCard() {
                   </p>
                 </div>
                 <Image
-                  src="/remitly-white.png"
-                  alt="Remitly Logo"
-                  width={48}
-                  height={48}
+                  src="/onepaycard.png"
+                  alt="OnePay Logo"
+                  width={40}
+                  height={40}
                   className="absolute top-3.5 right-3.5 rounded z-10"
                 />
               </div>
@@ -498,7 +498,7 @@ export function VirtualCard() {
                 {error || 'Something went wrong while creating your card.'}
               </p>
               <button
-                className="px-4 py-2 bg-gray-900 text-white rounded-full text-sm hover:bg-gray-800"
+                className="px-4 py-2 bg-[#17bbfa] text-white rounded-full text-sm hover:bg-[#15a8e6]"
                 onClick={() => setCardStatus('idle')}
               >
                 Try Again
@@ -516,7 +516,7 @@ export function VirtualCard() {
                 "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors",
                 cardStatus !== 'idle'
                   ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                  : "bg-[#2b415a] text-white hover:bg-[#3a5a7a]"
+                  : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
               )}
               onClick={handleCreateCard}
               disabled={cardStatus !== 'idle'}

@@ -72,8 +72,8 @@ export function Dashboard() {
         <div className="sticky top-0 z-10 border-b" style={{ backgroundColor: '#2b415a' }}>
           <div className="flex items-center justify-between px-4 py-3">
             <Image
-              src="/remitly-logo-white.png"
-              alt="Remitly Agent logo"
+              src="/onepaywhite.png"
+              alt="OnePay logo"
               priority
               width={180}
               height={60}
@@ -298,8 +298,8 @@ export function Dashboard() {
       <div className="w-full max-w-[1600px] mx-auto px-4 pt-3 pb-6 sm:pt-5">
         <div className="flex flex-col items-center mb-6">
           <Image
-            src="/remitlyDashb.png"
-            alt="Remitly Agent logo"
+            src="/onepaywhite.png"
+            alt="OnePay logo"
             priority
             width={260}
             height={85}

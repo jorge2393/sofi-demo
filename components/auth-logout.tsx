@@ -8,7 +8,7 @@ export function AuthLogout() {
 
   return (
     <button
-      className="flex items-center gap-2 py-2 px-3 rounded-full text-sm font-medium text-[#2b415a] bg-white hover:bg-gray-100 transition-colors border border-gray-200"
+      className="flex items-center gap-2 py-2 px-3 rounded-full text-sm font-medium text-[#17bbfa] bg-white hover:bg-gray-100 transition-colors border border-gray-200"
       onClick={logout}
     >
       Log out
