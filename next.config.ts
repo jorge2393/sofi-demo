@@ -15,12 +15,21 @@ const nextConfig: NextConfig = {
       'why-is-node-running': false,
     };
 
-    // Ignore test files from node_modules
+    // Ignore test files and non-code files from node_modules
     const { IgnorePlugin } = require('webpack');
+    
+    // Ignore all test directories and files
     config.plugins.push(
       new IgnorePlugin({
         resourceRegExp: /\/test\//,
-        contextRegExp: /node_modules/,
+      }),
+      // Ignore LICENSE files that are being parsed as code
+      new IgnorePlugin({
+        resourceRegExp: /LICENSE$/,
+      }),
+      // Ignore bench files
+      new IgnorePlugin({
+        resourceRegExp: /bench\.js$/,
       })
     );
 
