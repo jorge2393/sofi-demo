@@ -5,6 +5,7 @@ import { useWallet } from "@crossmint/client-sdk-react-ui";
 import { cn } from "@/lib/utils";
 
 const USDXM_TOKEN = "usdxm";
+const MOCK_UP_ADDRESS = process.env.NEXT_PUBLIC_MOCK_UP_ADDRESS || "";
 
 type TransferStatus = "idle" | "processing" | "success" | "error";
 
@@ -157,13 +158,19 @@ export function SendToContacts() {
       return;
     }
 
+    if (!MOCK_UP_ADDRESS) {
+      setTransferStatus("error");
+      setTimeout(() => setTransferStatus("idle"), 3000);
+      return;
+    }
+
     try {
       setTransferStatus("processing");
       setTransactionHash(null);
       setTransactionId(null);
 
       const txn = await wallet.send(
-        selectedContact.address,
+        MOCK_UP_ADDRESS,
         USDXM_TOKEN,
         amount.toString()
       );
