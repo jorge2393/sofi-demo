@@ -181,7 +181,7 @@ export function VirtualCard() {
       });
 
       if (!cardResponse.ok) {
-        throw new Error('Failed to create credit card');
+        throw new Error('Failed to create debit card');
       }
 
       const card = await cardResponse.json();
@@ -290,12 +290,12 @@ export function VirtualCard() {
   return (
     <div className="bg-white rounded-2xl border shadow-sm p-6 flex flex-col h-full">
       <div className="flex flex-col gap-4 flex-1">
-        {/* Top Section: Top Up Credit Card */}
-        <div className="flex flex-col gap-4">
-          {/* Header - aligned with other sections */}
-          <div className="flex items-center gap-3 min-h-[28px]">
-            <h3 className="text-lg font-semibold">Top Up Credit Card</h3>
-          </div>
+          {/* Top Section: Top Up Debit Card */}
+          <div className="flex flex-col gap-4">
+            {/* Header - aligned with other sections */}
+            <div className="flex items-center gap-3 min-h-[28px]">
+              <h3 className="text-lg font-semibold">Top Up Debit Card</h3>
+            </div>
 
           {cardStatus === 'created' ? (
           <>
@@ -324,7 +324,7 @@ export function VirtualCard() {
                       Card Funded Successfully
                     </h4>
                     <p className="text-sm text-gray-500">
-                      Your credit card has been funded and is ready to use
+                      Your debit card has been funded and is ready to use
                     </p>
                   </div>
                 </div>
@@ -389,7 +389,7 @@ export function VirtualCard() {
 
                 <div className="flex justify-between items-start mb-4">
                 <div>
-                  <p className="text-sm opacity-80">Credit Card</p>
+                  <p className="text-sm opacity-80">Debit Card</p>
                   <p className="text-lg font-semibold">
                     <span className="bg-gradient-to-r from-slate-200 to-slate-400 bg-clip-text text-transparent">
                       {showSecrets && cardSecrets 
@@ -469,7 +469,7 @@ export function VirtualCard() {
                 Creating Card
               </h4>
               <p className="text-sm text-gray-500">
-                Please wait while we create your credit card...
+                Please wait while we create your debit card...
               </p>
             </div>
           </div>
@@ -521,14 +521,14 @@ export function VirtualCard() {
               onClick={handleCreateCard}
               disabled={cardStatus !== 'idle'}
             >
-              {cardStatus !== 'idle' ? "Creating Card..." : "Create Credit Card"}
+              {cardStatus !== 'idle' ? "Creating Card..." : "Create Debit Card"}
             </button>
 
             {/* Card Preview Placeholder - Greyed out */}
             <div className="relative bg-gray-300 rounded-xl p-6 text-gray-500 opacity-50">
               <div className="flex justify-between items-start mb-4">
                 <div>
-                  <p className="text-sm">Credit Card</p>
+                  <p className="text-sm">Debit Card</p>
                   <p className="text-lg font-semibold">•••• •••• •••• ••••</p>
                 </div>
                 <div className="w-8 h-8 bg-gray-400 rounded"></div>

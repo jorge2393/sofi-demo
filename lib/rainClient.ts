@@ -114,7 +114,7 @@ class RainClient {
     });
   }
 
-  // Create credit card for approved customer (match demo payload)
+  // Create debit card for approved customer (match demo payload)
   async createCardForUser(
     userId: string,
     params: { displayName?: string; limitAmount?: number; status?: 'notActivated' | 'active' }

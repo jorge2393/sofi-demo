@@ -17,9 +17,9 @@ const features = [
     iconPath: "/trending-up.svg",
   },
   {
-    title: "Credit Card",
+    title: "Debit Card",
     description:
-      "Create and fund a credit card with USDXM. View balances and securely access card details when needed.",
+      "Create and fund a debit card with USDXM. View balances and securely access card details when needed.",
     iconPath: "/shield-check.svg",
   },
 ];
@@ -60,7 +60,7 @@ export function LandingPage({ isLoading }: { isLoading: boolean }) {
           <div className="flex flex-col gap-4">
             <h1 className="text-6xl font-bold">OnePay User Demo</h1>
             <p className="text-white/60 text-lg">
-            Sign in with email to create a smart wallet, receive money transfers, request cash pickups, or create and fund a credit card.
+            Sign in with email to create a smart wallet, receive money transfers, request cash pickups, or create and fund a debit card.
             </p>
           </div>
 

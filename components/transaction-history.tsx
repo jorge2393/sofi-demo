@@ -172,7 +172,7 @@ export function TransactionHistory() {
                         ) : (
                           event.to_address?.toLowerCase() === MOCK_UP_ADDRESS
                             ? "To Cash Pickup - NY Agent 2409"
-                            : `To Credit Card · Ending ${cardLast4 ?? "••••"}`
+                            : `To Debit Card · Ending ${cardLast4 ?? "••••"}`
                         )}
                       </div>
                     </div>

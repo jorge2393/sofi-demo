@@ -11,14 +11,14 @@
 </div>
 
 ## Introduction
-This demo demonstrates a OnePay agent interface built with Crossmint and Rain. Users sign in with email to auto‑create a smart wallet, receive money transfers, request cash pickups, or create and fund a credit card—then view balances, activity, and securely reveal card details.
+This demo demonstrates a OnePay agent interface built with Crossmint and Rain. Users sign in with email to auto‑create a smart wallet, receive money transfers, request cash pickups, or create and fund a debit card—then view balances, activity, and securely reveal card details.
 
 **Features:**
 - **Account Management**: View USDC balance on Base Sepolia
 - **Money Transfers**: Simulate money transfers via Circle faucet
 - **Cash Pickup**: Request cash pickup at OnePay agent locations
-- **Credit Cards**: Create and manage credit cards
-- **Card Funding**: Fund credit cards with USDC
+- **Debit Cards**: Create and manage debit cards
+- **Card Funding**: Fund debit cards with USDC
 - **Card Details**: Securely reveal PAN and CVC using RSA/AES encryption
 - **Transaction History**: View recent wallet activity
 
@@ -51,7 +51,7 @@ cp .env.example .env
 - `NEXT_PUBLIC_CROSSMINT_API_KEY`: Get from [Crossmint Dashboard](https://docs.crossmint.com/introduction/platform/api-keys/client-side)
 - `NEXT_PUBLIC_CHAIN`: Set to `base-sepolia` for Base Sepolia testnet
 - `NEXT_PUBLIC_MOCK_UP_ADDRESS`: Mock up wallet address for cash pickup functionality
-- `RAIN_API_KEY`: Get from [Rain Dashboard](https://rain.xyz) for credit card functionality
+- `RAIN_API_KEY`: Get from [Rain Dashboard](https://rain.xyz) for debit card functionality
 - `CIRCLE_FAUCET_API_KEY`: Get from [Circle Developer Console](https://developers.circle.com/) for USDC faucet functionality (format: `TEST_API_KEY:...`)
 
 
@@ -91,10 +91,10 @@ bun dev
 - First transaction requires an OTP flow to authorize the signature; subsequent transactions do not.
 - UI shows "Processing Request", confirms when on-chain success is detected, and generates a QR code for agent verification.
 
-### 3) Credit Card via Rain
+### 3) Debit Card via Rain
 1. KYC (demo-bypassed): Create a Rain user (returns `userId`).
 2. Create Rain smart contract for the user on Base Sepolia.
-3. Issue a credit card for the user (status active).
+3. Issue a debit card for the user (status active).
 4. Fund the card by sending USDC from the user’s smart wallet to the contract’s deposit address.
 5. Poll Rain endpoints to reflect spending power/balance on the card.
 6. Reveal card details (PAN/CVC) via secure RSA public-key handshake + AES-128-GCM decryption, performed on server-side API routes.
