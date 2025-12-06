@@ -9,8 +9,9 @@ import { TransactionHistory } from "./transaction-history";
 import { AuthLogout } from "./auth-logout";
 import { ReceiveTransfer } from "./receive-transfer";
 import { Footer } from "./footer";
+import { SendToContacts } from "./send-to-contacts";
 
-type TabType = "home" | "cash-pickup" | "virtual-card";
+type TabType = "home" | "cash-pickup" | "virtual-card" | "send-to-contacts";
 
 export function Dashboard() {
   const { wallet } = useWallet();
@@ -75,8 +76,8 @@ export function Dashboard() {
               src="/onepaywhite.png"
               alt="OnePay logo"
               priority
-              width={180}
-              height={60}
+              width={126}
+              height={42}
             />
             <AuthLogout />
           </div>
@@ -212,6 +213,12 @@ export function Dashboard() {
               <VirtualCard />
             </div>
           )}
+
+          {activeTab === "send-to-contacts" && (
+            <div className="px-4 py-4">
+              <SendToContacts />
+            </div>
+          )}
         </div>
 
         {/* Bottom Tab Navigation */}
@@ -258,10 +265,39 @@ export function Dashboard() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   strokeWidth={2}
-                  d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                 />
               </svg>
-              <span className="text-xs font-medium">Cash pickup</span>
+              <span className="text-xs font-medium">Cash Pickup</span>
+            </button>
+            <button
+              onClick={() => setActiveTab("send-to-contacts")}
+              className={`flex flex-col items-center justify-center flex-1 h-full transition-colors ${
+                activeTab === "send-to-contacts"
+                  ? "text-[#000000]"
+                  : "text-gray-500"
+              }`}
+            >
+              <svg
+                className="w-6 h-6 mb-1"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                />
+              </svg>
+              <span className="text-xs font-medium">Send</span>
             </button>
             <button
               onClick={() => setActiveTab("virtual-card")}
@@ -281,7 +317,7 @@ export function Dashboard() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   strokeWidth={2}
-                  d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                  d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"
                 />
               </svg>
               <span className="text-xs font-medium">Card</span>
