@@ -14,7 +14,7 @@ const chain = (process.env.NEXT_PUBLIC_CHAIN ?? "solana") as any;
 
 const customAppearance = {
   colors: {
-    accent: "#17bbfa",
+    accent: "#05aacf",
   },
 };
 

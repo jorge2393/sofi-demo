@@ -300,7 +300,7 @@ export function CashPickup() {
                 <div className="flex flex-col items-end flex-shrink-0">
                   <button
                     onClick={() => setSelectedAgent(agent)}
-                    className="px-5 py-2.5 bg-[#17bbfa] text-white rounded-lg text-sm font-semibold hover:bg-[#15a8e6] transition-colors shadow-sm"
+                    className="px-5 py-2.5 bg-[#05aacf] text-white rounded-lg text-sm font-semibold hover:bg-[#049ab8] transition-colors shadow-sm"
                   >
                     Select
                   </button>
@@ -367,7 +367,7 @@ export function CashPickup() {
             {selectedAgent && (
               <div className="w-full bg-gray-50 rounded-lg p-4 border">
                 <div className="flex items-start gap-3">
-                  <svg className="w-5 h-5 text-[#038de1] mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5 text-[#05aacf] mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
@@ -422,7 +422,7 @@ export function CashPickup() {
           <div className="flex flex-col gap-4 items-center py-8">
             <div className="w-16 h-16 rounded-full bg-blue-50 flex items-center justify-center">
               <svg
-                className="w-8 h-8 text-[#038de1]"
+                className="w-8 h-8 text-[#05aacf]"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -443,7 +443,7 @@ export function CashPickup() {
             </div>
             <div className="text-center">
               <h4 className="font-semibold text-gray-900 mb-2">
-                Find a OnePay Agent
+                Find a SoFi Agent
               </h4>
               <p className="text-sm text-gray-600 mb-6 max-w-sm">
                 Select an agent location near you to pick up your cash
@@ -451,7 +451,7 @@ export function CashPickup() {
             </div>
             <button
               onClick={() => setShowMap(true)}
-              className="w-full py-3 px-4 rounded-full text-sm font-medium bg-[#17bbfa] text-white hover:bg-[#15a8e6] transition-colors"
+              className="w-full py-3 px-4 rounded-full text-sm font-medium bg-[#05aacf] text-white hover:bg-[#049ab8] transition-colors"
             >
               Find an Agent
             </button>
@@ -544,7 +544,7 @@ export function CashPickup() {
                 "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors",
                 isLoading || !amount
                   ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                  : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
+                  : "bg-[#05aacf] text-white hover:bg-[#049ab8]"
               )}
               onClick={handleCashPickup}
               disabled={isLoading || !amount}
@@ -570,7 +570,7 @@ export function CashPickup() {
                   <div className="flex items-start justify-between">
                     <div className="flex-1">
                       <div className="flex items-center gap-2 mb-2">
-                        <svg className="w-4 h-4 text-[#038de1]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-4 h-4 text-[#05aacf]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                         </svg>
@@ -587,7 +587,7 @@ export function CashPickup() {
                     </div>
                     <button
                       onClick={() => setShowQrForRequest(showQrForRequest === request.id ? null : request.id)}
-                      className="ml-4 px-3 py-2 text-xs font-medium rounded-lg bg-[#17bbfa] text-white hover:bg-[#15a8e6] transition-colors"
+                      className="ml-4 px-3 py-2 text-xs font-medium rounded-lg bg-[#05aacf] text-white hover:bg-[#049ab8] transition-colors"
                     >
                       {showQrForRequest === request.id ? "Hide QR" : "Show QR"}
                     </button>

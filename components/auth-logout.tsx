@@ -8,11 +8,11 @@ export function AuthLogout() {
 
   return (
     <button
-      className="flex items-center gap-2 py-2 px-3 rounded-full text-sm font-medium text-white bg-[#17bbfa] hover:bg-[#15a8e6] transition-colors"
+      className="flex items-center gap-2 py-2 px-3 rounded-full text-sm font-medium text-[#05aacf] bg-white hover:bg-gray-100 transition-colors border border-gray-200"
       onClick={logout}
     >
       Log out
-      <Image src="/log-out.svg" alt="Logout" width={16} height={16} style={{ filter: 'brightness(0) invert(1)' }} />
+      <Image src="/log-out.svg" alt="Logout" width={16} height={16} style={{ filter: 'invert(52%) sepia(93%) saturate(1000%) hue-rotate(160deg) brightness(95%) contrast(95%)' }} />
     </button>
   );
 }

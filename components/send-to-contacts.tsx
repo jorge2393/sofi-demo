@@ -220,7 +220,7 @@ export function SendToContacts() {
               >
                 <div className="flex items-center gap-4">
                   {/* Avatar */}
-                  <div className="w-12 h-12 rounded-full bg-[#17bbfa] flex items-center justify-center flex-shrink-0">
+                  <div className="w-12 h-12 rounded-full bg-[#05aacf] flex items-center justify-center flex-shrink-0">
                     <span className="text-white font-semibold text-lg">
                       {contact.name.charAt(0).toUpperCase()}
                     </span>
@@ -328,7 +328,7 @@ export function SendToContacts() {
               <div className="bg-gray-50 rounded-lg p-4 border">
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-3 flex-1">
-                    <div className="w-10 h-10 rounded-full bg-[#17bbfa] flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-[#05aacf] flex items-center justify-center flex-shrink-0">
                       <span className="text-white font-semibold">
                         {selectedContact.name.charAt(0).toUpperCase()}
                       </span>
@@ -404,7 +404,7 @@ export function SendToContacts() {
                   "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors mt-6",
                   isLoading || !amount
                     ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                    : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
+                    : "bg-[#05aacf] text-white hover:bg-[#049ab8]"
                 )}
                 onClick={handleSend}
                 disabled={isLoading || !amount}
@@ -428,7 +428,7 @@ export function SendToContacts() {
                   className="border rounded-lg p-4 hover:bg-gray-50 transition-colors"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-[#17bbfa] flex items-center justify-center flex-shrink-0">
+                    <div className="w-8 h-8 rounded-full bg-[#05aacf] flex items-center justify-center flex-shrink-0">
                       <span className="text-white font-semibold text-xs">
                         {request.contact.name.charAt(0).toUpperCase()}
                       </span>

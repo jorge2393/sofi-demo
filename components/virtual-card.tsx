@@ -361,7 +361,7 @@ export function VirtualCard() {
                       "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors",
                       isFundLoading || !fundAmount || isFundSuccess
                         ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                        : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
+                        : "bg-[#05aacf] text-white hover:bg-[#049ab8]"
                     )}
                     onClick={handleFundCard}
                     disabled={isFundLoading || !fundAmount || isFundSuccess}
@@ -400,8 +400,8 @@ export function VirtualCard() {
                   </p>
                 </div>
                 <Image
-                  src="/onepaycard.png"
-                  alt="OnePay Logo"
+                  src="/sofi_white.png"
+                  alt="SoFi Logo"
                   width={40}
                   height={40}
                   className="absolute top-3.5 right-3.5 rounded z-10"
@@ -498,7 +498,7 @@ export function VirtualCard() {
                 {error || 'Something went wrong while creating your card.'}
               </p>
               <button
-                className="px-4 py-2 bg-[#17bbfa] text-white rounded-full text-sm hover:bg-[#15a8e6]"
+                className="px-4 py-2 bg-[#05aacf] text-white rounded-full text-sm hover:bg-[#049ab8]"
                 onClick={() => setCardStatus('idle')}
               >
                 Try Again
@@ -516,7 +516,7 @@ export function VirtualCard() {
                 "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors",
                 cardStatus !== 'idle'
                   ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-                  : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
+                  : "bg-[#05aacf] text-white hover:bg-[#049ab8]"
               )}
               onClick={handleCreateCard}
               disabled={cardStatus !== 'idle'}

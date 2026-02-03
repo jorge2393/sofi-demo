@@ -214,7 +214,7 @@ export function TransactionHistory() {
                 fundButton.click();
               }
             }}
-            className="px-6 py-2.5 rounded-full text-sm font-medium bg-[#17bbfa] text-white hover:bg-[#15a8e6] transition-colors"
+            className="px-6 py-2.5 rounded-full text-sm font-medium bg-[#05aacf] text-white hover:bg-[#049ab8] transition-colors"
           >
               Simulate transfer
           </button>

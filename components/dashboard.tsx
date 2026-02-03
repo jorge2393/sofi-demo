@@ -70,11 +70,11 @@ export function Dashboard() {
     return (
       <div className="min-h-screen bg-gray-50 flex flex-col pb-20">
         {/* Header with Logo */}
-        <div className="sticky top-0 z-10 border-b" style={{ backgroundColor: '#000000' }}>
+        <div className="sticky top-0 z-10 border-b" style={{ backgroundColor: '#05aacf' }}>
           <div className="flex items-center justify-between px-4 py-3">
             <Image
-              src="/onepaywhite.png"
-              alt="OnePay logo"
+              src="/sofi_logo.png"
+              alt="Sofi Logo"
               priority
               width={126}
               height={42}
@@ -334,8 +334,8 @@ export function Dashboard() {
       <div className="w-full max-w-[1600px] mx-auto px-4 pt-3 pb-6 sm:pt-5">
         <div className="flex flex-col items-center mb-6">
           <Image
-            src="/onepaywhite.png"
-            alt="OnePay logo"
+            src="/sofi_logo.png"
+            alt="SoFi logo"
             priority
             width={260}
             height={85}

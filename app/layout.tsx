@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "OnePay Agent Demo",
+  title: "SoFi Demo",
   description: "A quickstart for wallets",
 };
 

@@ -4,19 +4,19 @@
 <img width="200" alt="Image" src="https://github.com/user-attachments/assets/8b617791-cd37-4a5a-8695-a7c9018b7c70" />
 <br>
 <br>
-<h1>OnePay Agent Demo</h1>
+<h1>SoFi Agent Demo</h1>
 
 <br>
 <br>
 </div>
 
 ## Introduction
-This demo demonstrates a OnePay agent interface built with Crossmint and Rain. Users sign in with email to auto‑create a smart wallet, receive money transfers, request cash pickups, or create and fund a debit card—then view balances, activity, and securely reveal card details.
+This demo demonstrates a SoFi agent interface built with Crossmint and Rain. Users sign in with email to auto‑create a smart wallet, receive money transfers, request cash pickups, or create and fund a debit card—then view balances, activity, and securely reveal card details.
 
 **Features:**
 - **Account Management**: View USDC balance on Base Sepolia
 - **Money Transfers**: Simulate money transfers via Circle faucet
-- **Cash Pickup**: Request cash pickup at OnePay agent locations
+- **Cash Pickup**: Request cash pickup at SoFi agent locations
 - **Debit Cards**: Create and manage debit cards
 - **Card Funding**: Fund debit cards with USDC
 - **Card Details**: Securely reveal PAN and CVC using RSA/AES encryption
@@ -26,7 +26,7 @@ This demo demonstrates a OnePay agent interface built with Crossmint and Rain. U
 ## Setup
 1. Clone the repository and navigate to the project folder:
 ```bash
-git clone https://github.com/jorge2393/onepay-demo.git && cd onepay-demo
+git clone https://github.com/jorge2393/sofi-demo.git && cd sofi-demo
 ```
 
 2. Install all dependencies:

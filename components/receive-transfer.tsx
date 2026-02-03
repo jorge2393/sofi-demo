@@ -170,7 +170,7 @@ export function ReceiveTransfer() {
             "w-full py-3 px-4 rounded-full text-sm font-medium transition-colors cursor-pointer",
             isClaiming
               ? "bg-gray-200 text-gray-500 cursor-not-allowed"
-              : "bg-[#17bbfa] text-white hover:bg-[#15a8e6]"
+              : "bg-[#05aacf] text-white hover:bg-[#049ab8]"
           )}
         >
           {isClaiming ? "Receiving Money Transfer..." : "Receive Money Transfer"}
